@@ -83,10 +83,17 @@ Ulash nuqtalari:
 Ikkala qism alohida Vercel loyihasi sifatida joylanadi. Backend Vercel'da **serverless** ishlaydi:
 `api/index.js` → `src/app.js`, bot esa **webhook** orqali (`/telegram/webhook`).
 
+**Deploy avtomatik:** ikkala Vercel loyihasi GitHub'dagi `YAQUB-PIZZA-bot` repo'siga ulangan.
+`main` branch'ga har bir `git push` ikkalasini ham production'ga avtomatik deploy qiladi:
+- `yaqub-pizza` → Root Directory `frontend`
+- `yaqub-pizza-api` → Root Directory `backend`
+
 ```powershell
-cd backend;  npx.cmd vercel link --yes --project yaqub-pizza-api;  npx.cmd vercel deploy --prod --yes
-cd frontend; npx.cmd vercel link --yes --project yaqub-pizza;      npx.cmd vercel deploy --prod --yes
+git add -A; git commit -m "o'zgarish izohi"; git push
 ```
+Laptopdan `vercel deploy` qilish shart emas (Root Directory sozlangani uchun `frontend/` yoki `backend/`
+ichidan ishga tushirilsa xato beradi). Deploy holati: Vercel dashboard → loyiha → Deployments.
+
 Vercel muhit o'zgaruvchilari:
 - **backend:** `BOT_TOKEN`, `DATABASE_URL`, `ADMIN_TG_ID`, `WEBAPP_URL` (frontend), `CORS_ORIGINS` (frontend), `WEBHOOK_DOMAIN` (backend), `WEBHOOK_SECRET`
 - **frontend:** `NEXT_PUBLIC_API_URL` (backend), `NEXT_PUBLIC_ADMIN_TG_ID`, `NEXT_PUBLIC_BOT_USERNAME`
