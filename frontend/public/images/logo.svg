@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Yaqub Pizza">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC24D"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="#1E0707"/>
+  <path d="M64 22 L104 98 Q64 116 24 98 Z" fill="url(#g)"/>
+  <path d="M24 98 Q64 116 104 98 L100 90 Q64 106 28 90 Z" fill="#C9772B"/>
+  <circle cx="64" cy="52" r="8" fill="#B91F27"/>
+  <circle cx="52" cy="76" r="8" fill="#B91F27"/>
+  <circle cx="78" cy="80" r="7" fill="#B91F27"/>
+</svg>

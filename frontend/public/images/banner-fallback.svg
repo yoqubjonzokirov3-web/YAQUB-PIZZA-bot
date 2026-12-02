@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" role="img" aria-label="Yaqub Pizza">
+  <defs>
+    <radialGradient id="bg" cx="70%" cy="40%" r="80%">
+      <stop offset="0" stop-color="#8A2A22"/>
+      <stop offset="0.55" stop-color="#3A1010"/>
+      <stop offset="1" stop-color="#140404"/>
+    </radialGradient>
+    <radialGradient id="cheese" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#FFE3A3"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="720" fill="url(#bg)"/>
+  <g transform="translate(760 360)">
+    <circle r="300" fill="#C9772B"/>
+    <circle r="272" fill="#D8432B"/>
+    <circle r="258" fill="url(#cheese)"/>
+    <g fill="#B91F27">
+      <circle cx="-90" cy="-110" r="38"/>
+      <circle cx="70" cy="-150" r="36"/>
+      <circle cx="140" cy="20" r="38"/>
+      <circle cx="-20" cy="10" r="34"/>
+      <circle cx="-150" cy="70" r="36"/>
+      <circle cx="40" cy="150" r="38"/>
+    </g>
+    <g fill="#3F8F3A">
+      <ellipse cx="0" cy="-80" rx="22" ry="11" transform="rotate(-30)"/>
+      <ellipse cx="-120" cy="-20" rx="20" ry="10" transform="rotate(40)"/>
+      <ellipse cx="110" cy="110" rx="22" ry="11"/>
+    </g>
+  </g>
+  <rect width="1080" height="720" fill="#140404" opacity="0.25"/>
+</svg>

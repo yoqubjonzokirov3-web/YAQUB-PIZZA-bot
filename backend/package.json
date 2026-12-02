@@ -1,0 +1,30 @@
+{
+  "name": "yaqub-pizza-backend",
+  "version": "1.0.0",
+  "description": "Yaqub Pizza — Telegram Bot + REST API (Express, Telegraf, Sequelize, PostgreSQL / NeonDB)",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon --watch src src/index.js",
+    "seed": "node src/database/seed.js",
+    "seed:force": "node src/database/seed.js --force",
+    "setup:telegram": "node scripts/setup-telegram.js",
+    "setup:db": "node scripts/setup-db.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "pg": "^8.13.1",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.5",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
